@@ -1,4 +1,4 @@
-package com.example.unit_converter
+package com.unit.converter.awd
 
 import io.flutter.embedding.android.FlutterActivity
 
